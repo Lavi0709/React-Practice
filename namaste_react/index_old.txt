@@ -1,0 +1,35 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="styesheet" href="./index.css">
+    <title>Lavanya Re-start</title>
+</head>
+<body> -->
+    <!-- Ep:01 Part 1
+    Hello world Using HTML
+    <h1>Hello World!</h1> -->
+
+    <!--Ep:01 Part 2 Hello world Using javascript-->
+     <!-- <div id="root"></div>
+     <script>
+        const heading = document.createElement("h1");//Creating html element in JS using document.createElement and assigning it to a variable
+        heading.innerHTML = "Hello World from javascript!";//inserting value in that element
+
+        const root = getElementById("root");//getting the element by ID
+        root.appendChild(heading);//appending the element with the variable
+     </script> -->
+
+     
+    <!--Ep:01 Part 2 Hello world Using ReactJS-->
+        <!-- <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+        <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+        <div id="root"></div>
+        <script>
+            const heading = React.createElement("h1",{},"Hello World from React!");
+            const root = ReactDOM.createRoot(document.getElementById("root"));
+            root.render(heading);
+        </script> -->
+<!-- </body>
+</html> -->
